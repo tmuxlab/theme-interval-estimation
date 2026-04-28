@@ -1,2 +1,2 @@
 # theme-interval-estimation
-This repository provides code, datasets, and experimental results related to interval estimation in software reliability assessment.
+This README is a placeholder and will be updated as the project is organized.
